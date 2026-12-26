@@ -1,4 +1,4 @@
-# 📊 نتایج استخراج (آخرین به‌روزرسانی: 2026-12-26 19:26:48 +0330)
+# 📊 نتایج استخراج (آخرین به‌روزرسانی: 2026-12-26 23:19:07 +0330)
 
 این فایل به صورت خودکار ایجاد شده است.
 
@@ -8,7 +8,10 @@
 
 ## 📁 فایل‌های پروتکل‌ها
 
-هیچ کانفیگ پروتکلی یافت نشد.
+| پروتکل | تعداد کل | لینک |
+|---|---|---|
+| ShadowSocks | 3903 | [`ShadowSocks.txt`](https://raw.githubusercontent.com/miladtahanian/V2RayScrapeByCountry/refs/heads/main/output_configs/ShadowSocks.txt) |
+| Vless | 3903 | [`Vless.txt`](https://raw.githubusercontent.com/miladtahanian/V2RayScrapeByCountry/refs/heads/main/output_configs/Vless.txt) |
 
 ## 🌍 فایل‌های کشورها (حاوی کانفیگ)
 
